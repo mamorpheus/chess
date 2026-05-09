@@ -1,0 +1,13 @@
+# 编译产物
+*.exe
+
+# Claude Code 本地数据
+.claude/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 系统文件
+Thumbs.db
+Desktop.ini
